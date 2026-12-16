@@ -4,3 +4,4 @@
 devenv.local.nix
 
 .venv
+__pycache__/
